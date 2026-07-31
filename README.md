@@ -79,6 +79,26 @@ streamlit run app.py
 
 Streamlit will open the dashboard in your browser. It loads the latest general news on the home page. Enter a topic, choose **Latest (24 hours)**, **This week**, or **This month**, and select **Search News** whenever you want a different search.
 
+## Deploy on Streamlit Community Cloud
+
+The repository is ready to deploy because `app.py` and `requirements.txt` are in its root directory.
+
+1. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub.
+2. Select **Create app**, then choose the `Harshit-Verma03/NewsFlare` repository.
+3. Select the `main` branch and set the entrypoint file to `app.py`.
+4. Open **Advanced settings**, choose Python 3.11, and add these secrets. Replace the placeholder values with your real keys:
+
+   ```toml
+   TAVILY_API_KEY = "your_tavily_key"
+   GROQ_API_KEY = "your_groq_key"
+   GROQ_MODEL = "llama-3.1-8b-instant"
+   MAX_RESULTS = "6"
+   ```
+
+5. Select **Deploy** and wait for Streamlit to provide your public app URL.
+
+Never add the keys to GitHub or commit `.env`. Both `.env` and `.streamlit/secrets.toml` are excluded by `.gitignore`.
+
 ## How the Workflow Works
 
 The shared LangGraph state contains the four news-result fields plus one small time-window setting:
