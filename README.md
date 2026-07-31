@@ -1,4 +1,4 @@
-# News Flare – AI News Aggregation Agent
+## 📰 News Flare | 🌐 [Live Demo](https://hv-newsflare.streamlit.app/)
 
 News Flare is a simple AI news dashboard built for learning and portfolio projects. It searches for current news using Tavily, removes duplicate headlines, uses Groq to produce short summaries and categories, and displays the result in Streamlit.
 
